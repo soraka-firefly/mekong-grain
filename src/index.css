@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pure-white: #FEFEFE;
+  --color-deep-paddy-green: #1B4332;
+  --color-golden-harvest: #FFC24F;
+  --color-soft-mist-gray: #F4F6F5;
+  --color-primary: #1B4332;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #C1ECD4;
+  --color-on-primary-container: #002114;
+  --color-primary-hover: #0E3727;
+  --color-accent: #FFC24F;
+  --color-on-accent: #271900;
+  --color-accent-container: #FFEED8;
+  --color-on-accent-container: #271900;
+  --color-surface: #FEFEFE;
+  --color-surface-container-low: #FBFDFC;
+  --color-surface-container: #F4F6F5;
+  --color-surface-container-high: #EBF3EC;
+  --color-on-surface: #161D19;
+  --color-on-surface-variant: #414844;
+  --color-outline: #717973;
+  --color-outline-variant: #DDE4DE;
+  --color-hero-scrim: #002114;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+
+  --radius-sm: 6px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --font-display: "Manrope", sans-serif;
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Public Sans", sans-serif;
+  --font-label: "Public Sans", sans-serif;
+
+  --ease-state-change: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@utility rounded-DEFAULT {
+  border-radius: 12px;
+}
+
+@utility text-display-lg {
+  font-size: 56px;
+  line-height: 64px;
+  letter-spacing: -1.2px;
+  font-weight: 700;
+}
+
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.6px;
+  font-weight: 700;
+}
+
+@utility text-display-md {
+  font-size: 44px;
+  line-height: 52px;
+  letter-spacing: -0.8px;
+  font-weight: 700;
+}
+
+@utility text-display-md-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.4px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.4px;
+  font-weight: 600;
+}
+
+@utility text-headline-md {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.2px;
+  font-weight: 600;
+}
+
+@utility text-headline-sm {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+
+@utility text-body-lg {
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-sm {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-label-lg {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.1px;
+  font-weight: 600;
+}
+
+@utility text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+@utility text-label-sm {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

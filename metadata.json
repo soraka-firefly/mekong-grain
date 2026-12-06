@@ -1,0 +1,8 @@
+{
+  "name": "Mekong Grain — Vietnam Rice Export",
+  "description": "B2B export platform for Mekong Grain, supplying ISO 22000 certified Vietnamese ST25, Jasmine 85, Japonica, and white rice from the Mekong Delta to global buyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
