@@ -80,23 +80,23 @@ export function HomePage({
   return (
     <main id="top" className="flex-1 flex flex-col gap-section pb-section">
       {/* Hero Banner Section */}
-      <section className="max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin pt-gutter-lg">
-        <div className="relative overflow-hidden rounded-lg min-h-[540px] md:min-h-[600px] flex items-center justify-center">
-          <ResilientImage
-            src={IMAGES.heroPaddy}
-            alt={
-              lang === 'vi'
-                ? 'Cánh đồng lúa chín vàng Đồng bằng sông Cửu Long nhìn từ trên cao'
-                : 'Aerial view of golden ripe rice paddy fields in the Mekong Delta, Vietnam'
-            }
-            className="absolute inset-0 h-full w-full object-cover"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-b from-hero-scrim/70 via-hero-scrim/60 to-hero-scrim/85"
-            aria-hidden="true"
-          />
+      <section className="relative w-full overflow-hidden min-h-[560px] md:min-h-[640px] flex items-center justify-center">
+        <ResilientImage
+          src={IMAGES.heroPaddy}
+          alt={
+            lang === 'vi'
+              ? 'Cánh đồng lúa chín vàng Đồng bằng sông Cửu Long nhìn từ trên cao'
+              : 'Aerial view of golden ripe rice paddy fields in the Mekong Delta, Vietnam'
+          }
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div
+          className="absolute inset-0 bg-gradient-to-b from-hero-scrim/70 via-hero-scrim/60 to-hero-scrim/85"
+          aria-hidden="true"
+        />
 
-          <div className="relative z-10 max-w-4xl mx-auto px-gutter-lg py-gutter-xl text-center flex flex-col items-center gap-gutter-lg">
+        <div className="relative z-10 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-section">
+          <div className="max-w-4xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
             <span className="inline-flex items-center gap-2 rounded-full bg-accent px-4 py-1.5 font-label text-label-md text-on-accent uppercase tracking-wider">
               {lang === 'vi'
                 ? 'Đồng bằng sông Cửu Long • Tiêu chuẩn Xuất khẩu'
